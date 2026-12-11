@@ -15,27 +15,21 @@ text{font-family:'Inter', 'Segoe UI', system-ui, sans-serif}
 </style>
 <line x1="0" y1=".5" x2="900" y2=".5" stroke="#464239"/>
 <text x="0" y="40" class="mono" font-size="11" letter-spacing="1.6" fill="#9c9890">LANGAGES</text>
-<g transform="translate(0 62)"><g class="bar"><rect x="0.0" width="484.6" height="8" fill="#e4ae28"/><rect x="486.6" width="202.7" height="8" fill="#af8831"/><rect x="691.3" width="63.0" height="8" fill="#7c6431"/><rect x="756.3" width="48.8" height="8" fill="#56482d"/><rect x="807.1" width="41.8" height="8" fill="#bbb7af"/><rect x="850.8" width="15.6" height="8" fill="#9c9890"/><rect x="868.4" width="29.6" height="8" fill="#464239"/></g></g>
+<g transform="translate(0 62)"><g class="bar"><rect x="0.0" width="634.0" height="8" fill="#e4ae28"/><rect x="636.0" width="144.4" height="8" fill="#af8831"/><rect x="782.4" width="53.8" height="8" fill="#7c6431"/><rect x="838.3" width="47.0" height="8" fill="#56482d"/><rect x="887.3" width="10.7" height="8" fill="#bbb7af"/></g></g>
 <g class="r" style="animation-delay:0.40s"><rect x="0" y="109" width="9" height="9" fill="#e4ae28"/>
 <text x="18" y="118" font-size="14.5" fill="#efebe2">TypeScript</text>
-<text x="201" y="118" text-anchor="end" class="it" font-size="15" fill="#bbb7af">54.1 %</text></g>
+<text x="201" y="118" text-anchor="end" class="it" font-size="15" fill="#bbb7af">70.7 %</text></g>
 <g class="r" style="animation-delay:0.46s"><rect x="249" y="109" width="9" height="9" fill="#af8831"/>
-<text x="267" y="118" font-size="14.5" fill="#efebe2">Java</text>
-<text x="426" y="118" text-anchor="end" class="it" font-size="15" fill="#bbb7af">22.7 %</text></g>
+<text x="267" y="118" font-size="14.5" fill="#efebe2">CSS</text>
+<text x="426" y="118" text-anchor="end" class="it" font-size="15" fill="#bbb7af">16.3 %</text></g>
 <g class="r" style="animation-delay:0.52s"><rect x="474" y="109" width="9" height="9" fill="#7c6431"/>
-<text x="492" y="118" font-size="14.5" fill="#efebe2">JavaScript</text>
-<text x="651" y="118" text-anchor="end" class="it" font-size="15" fill="#bbb7af">7.2 %</text></g>
+<text x="492" y="118" font-size="14.5" fill="#efebe2">Java</text>
+<text x="651" y="118" text-anchor="end" class="it" font-size="15" fill="#bbb7af">6.2 %</text></g>
 <g class="r" style="animation-delay:0.58s"><rect x="699" y="109" width="9" height="9" fill="#56482d"/>
-<text x="717" y="118" font-size="14.5" fill="#efebe2">CSS</text>
-<text x="876" y="118" text-anchor="end" class="it" font-size="15" fill="#bbb7af">5.6 %</text></g>
+<text x="717" y="118" font-size="14.5" fill="#efebe2">JavaScript</text>
+<text x="876" y="118" text-anchor="end" class="it" font-size="15" fill="#bbb7af">5.4 %</text></g>
 <g class="r" style="animation-delay:0.64s"><rect x="0" y="145" width="9" height="9" fill="#bbb7af"/>
-<text x="18" y="154" font-size="14.5" fill="#efebe2">HTML</text>
-<text x="201" y="154" text-anchor="end" class="it" font-size="15" fill="#bbb7af">4.9 %</text></g>
-<g class="r" style="animation-delay:0.70s"><rect x="249" y="145" width="9" height="9" fill="#9c9890"/>
-<text x="267" y="154" font-size="14.5" fill="#efebe2">Rust</text>
-<text x="426" y="154" text-anchor="end" class="it" font-size="15" fill="#bbb7af">2.0 %</text></g>
-<g class="r" style="animation-delay:0.76s"><rect x="474" y="145" width="9" height="9" fill="#464239"/>
-<text x="492" y="154" font-size="14.5" fill="#efebe2">Autres</text>
-<text x="651" y="154" text-anchor="end" class="it" font-size="15" fill="#bbb7af">3.5 %</text></g>
+<text x="18" y="154" font-size="14.5" fill="#efebe2">Autres</text>
+<text x="201" y="154" text-anchor="end" class="it" font-size="15" fill="#bbb7af">1.4 %</text></g>
 <line x1="0" y1="189.5" x2="900" y2="189.5" stroke="#312d26"/>
 </svg>
