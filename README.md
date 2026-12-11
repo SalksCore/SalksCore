@@ -1,127 +1,97 @@
-<!--
-  Profil de Salks. — DA des vitrines : fond encre chaud ou papier, titres en Source Serif 4,
-  filets fins plutôt que cartes, une couleur par projet (salks-kit/vitrine.css).
-  assets/*          → node scripts/build-static.mjs (panthéon et dessins : scripts/pantheon.mjs)
-  assets/generated/ → node scripts/generate-stats.mjs, chaque nuit par .github/workflows/profile.yml
--->
+<!-- Écrit par scripts/readme.mjs (dépôt SalksCore/SalksCore) : modifier scripts/readmes/profil.md puis relancer. -->
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=5"/><img src="./assets/hero-dark.svg?v=5" width="100%" alt="Salks. — Ensemble, construisons quelque chose de grand. Développeur Minecraft et web, en freelance."/></picture>
-
-<p>
-  <a href="#projets"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-projects-light.svg?v=5"/><img src="./assets/btn-projects-dark.svg?v=5" height="46" alt="Voir mes projets"/></picture></a>&nbsp;
-  <a href="#contact"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-contact-light.svg?v=5"/><img src="./assets/btn-contact-dark.svg?v=5" height="46" alt="Me contacter"/></picture></a>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Salks. Ensemble, construisons quelque chose de grand. Développeur Minecraft et web, en freelance."></picture></p>
+<p align="center">
+<a href="#projets"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-mes-projets-light.svg"><img src="assets/btn-mes-projets-dark.svg" height="46" alt="Mes projets"></picture></a>&nbsp;
+<a href="https://salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-salks-me-light.svg"><img src="assets/btn-salks-me-dark.svg" height="46" alt="salks.me"></picture></a>&nbsp;
+<a href="#contact"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-me-contacter-light.svg"><img src="assets/btn-me-contacter-dark.svg" height="46" alt="Me contacter"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/cover-light.svg?v=5"/><img src="./assets/cover-dark.svg?v=5" width="100%" alt="Salks à son bureau, version Minecraft"/></picture>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/facts-light.svg"><img src="assets/facts-dark.svg" width="100%" alt="4 projets open source, AGPL-3.0 licence commune, Java · TS Minecraft et web, France à distance"></picture></p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/generated/tiles-light.svg?v=5"/><img src="./assets/generated/tiles-dark.svg?v=5" width="100%" alt="Chiffres clés des 12 derniers mois"/></picture>
+## À propos
 
-<br/>
+Je développe pour Minecraft **Java** et **Bedrock** (plugins Bukkit / Spigot et PocketMine-MP, mods Forge, systèmes de jeu complets) et pour le **web** : sites, panels d'administration et API, du schéma de base de données jusqu'à la mise en ligne.
 
-<!-- ─────────────────────────────────────────────────────────── α′ qui suis-je -->
+Mes outils sont gratuits, développés au lycée, et publiés en open source sous **GNU AGPL-3.0**. Chacun a son site, sa couleur et sa documentation.
 
-<a name="a-propos"></a>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/section-about-light.svg?v=5"/><img src="./assets/section-about-dark.svg?v=5" width="100%" alt="α′ Qui suis-je — Développeur Minecraft et web."/></picture>
+| | |
+|---|---|
+| **Base** | France, à distance |
+| **Équipe** | [@EarthQuestMc](https://github.com/EarthQuestMc) |
+| **Discord** | salks |
+| **Contact** | salks.pro@gmail.com |
 
-Je développe pour Minecraft **Java** et **Bedrock** depuis plusieurs années : plugins Bukkit / Spigot et PocketMine-MP, mods Forge, systèmes de jeu complets. Côté web : panels d’administration, sites et API, du schéma de base de données jusqu’à la mise en prod.
+## Projets
 
-Aujourd’hui je passe en **freelance** et j’ouvre mon agenda à de nouveaux projets. Chaque projet porte le nom d’une divinité grecque, a son site, sa couleur, et sa doc sur [Chronos](https://docs.salks.me).
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards-light.svg"><img src="assets/cards-dark.svg" width="100%" alt="Hermès : Commandes, espace client, avis, captcha, bienvenue, automodération. Mnémosyne : Le brief du matin, les alertes en direct, le sac du lendemain, l’heure de départ. Calliope : Explication linéaire, dissertation, tableau d’explicitation. PDF ou Word. MySchool : Scanne tes cours, retrouve-les partout, révise avec Claude. Kern : Ton poste de commande desktop. Don : Aider les projets à rester gratuits."></picture></p>
 
-<sub><code>BASE</code>&nbsp; France · Remote &nbsp;&nbsp;&nbsp; <code>ÉQUIPE</code>&nbsp; <a href="https://github.com/EarthQuestMc">@EarthQuestMc</a> &nbsp;&nbsp;&nbsp; <code>DISCORD</code>&nbsp; salks &nbsp;&nbsp;&nbsp; <code>SITE</code>&nbsp; <a href="https://salks.me">salks.me</a></sub>
-
-<br/>
-
-<!-- ─────────────────────────────────────────────────────────────── β′ projets -->
-
-<a name="projets"></a>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/section-projects-light.svg?v=5"/><img src="./assets/section-projects-dark.svg?v=5" width="100%" alt="β′ Projets — Ce que j’ai construit."/></picture>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/pantheon-light.svg?v=5"/><img src="./assets/pantheon-dark.svg?v=5" width="100%" alt="Le panthéon : Chronos, Héphaïstos, Hermès, Mnémosyne, Calliope, Athéna, Gaïa, Apollon, Prométhée"/></picture>
-
-<br/>
-
-<p>
-<a href="https://docs.salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/chronos-light.svg?v=5"/><img src="./assets/projects/chronos-dark.svg?v=5" width="100%" alt="Chronos · Chronos — la doc de tous mes projets"/></picture></a><br/>
-<a href="https://kern.salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/kern-light.svg?v=5"/><img src="./assets/projects/kern-dark.svg?v=5" width="100%" alt="Kern · Héphaïstos — mon poste de commande desktop"/></picture></a><br/>
-<a href="https://hermes.salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/hermes-light.svg?v=5"/><img src="./assets/projects/hermes-dark.svg?v=5" width="100%" alt="Hermès — le bot Discord du freelance"/></picture></a><br/>
-<a href="https://mnemo.salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/mnemosyne-light.svg?v=5"/><img src="./assets/projects/mnemosyne-dark.svg?v=5" width="100%" alt="Mnémosyne — PRONOTE dans tes messages Discord"/></picture></a><br/>
-<a href="https://calliope.salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/calliope-light.svg?v=5"/><img src="./assets/projects/calliope-dark.svg?v=5" width="100%" alt="Calliope — tes fiches du bac de français, en PDF ou en Word"/></picture></a><br/>
-<a href="https://myschool.salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/myschool-light.svg?v=5"/><img src="./assets/projects/myschool-dark.svg?v=5" width="100%" alt="MySchool · Athéna — mon classeur archivé"/></picture></a><br/>
-<a href="https://docs.salks.me/minecraft"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/minecraft-light.svg?v=5"/><img src="./assets/projects/minecraft-dark.svg?v=5" width="100%" alt="Minecraft · Gaïa — mods et plugins Java et Bedrock"/></picture></a><br/>
-<a href="https://salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/portfolio-light.svg?v=5"/><img src="./assets/projects/portfolio-dark.svg?v=5" width="100%" alt="Portfolio · Apollon — mon site bilingue"/></picture></a><br/>
-<a href="https://github.com/SalksCore/GameOfLife-API"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/gameoflife-light.svg?v=5"/><img src="./assets/projects/gameoflife-dark.svg?v=5" width="100%" alt="GameOfLife · Prométhée — jeu multijoueur temps réel"/></picture></a><br/>
-</p>
+| Projet | Ce que c'est | Stack | Code |
+|---|---|---|---|
+| **Hermès** | Bot Discord des freelances : commandes, espaces clients, avis | TypeScript, discord.js, MySQL | [hermes-bot](https://github.com/SalksCore/hermes-bot) |
+| **Mnémosyne** | PRONOTE dans tes messages Discord | TypeScript, GTFS, canvas | [Mn-mosyne](https://github.com/SalksCore/Mn-mosyne) |
+| **Calliope** | Fiches du bac de français, en PDF ou en Word | Next.js, jsPDF, pdf.js | [calliope](https://github.com/SalksCore/calliope) |
+| **MySchool** | Le classeur numérique, scanné et rangé tout seul | Flutter, Supabase, OCR | [MySchool](https://github.com/SalksCore/MySchool) |
+| **Kern** | Ton poste de commande desktop | Tauri, React | bientôt |
 
 <details>
 <summary><b>Et aussi</b></summary>
-<br/>
 
-- **Kernpath et Cairn** — les ancêtres de Kern : Git, GitHub et Trello dans une app native Tauri.
-- **Kernpath Docs** — remplacée par Chronos, qui documente désormais tous les projets.
-- **Satisfactory** — mes forks de [FicsIt-Networks](https://github.com/SalksCore/FicsIt-Networks) et [FicsIt-Cam](https://github.com/SalksCore/FicsIt-Cam) (C++, Unreal).
-- **MicroBit** — [le code de mes cartes micro:bit](https://github.com/SalksCore/MicroBit).
+- **Satisfactory** : mes forks de [FicsIt-Networks](https://github.com/SalksCore/FicsIt-Networks) et [FicsIt-Cam](https://github.com/SalksCore/FicsIt-Cam) (C++, Unreal).
+- **GameOfLife** : [un jeu multijoueur en temps réel](https://github.com/SalksCore/GameOfLife-API).
+- **MicroBit** : [le code de mes cartes micro:bit](https://github.com/SalksCore/MicroBit).
 
 </details>
 
-<br/>
+## Minecraft
 
-<!-- ────────────────────────────────────────────────────────────── γ′ parcours -->
+| Serveur | Rôle | Plateforme |
+|---|---|---|
+| **EarthQuestMC** | Développeur Java : mods Forge, plugins, réseau mod ↔ plugin | Java 1.7.10 |
+| **EarthQuestMC** | Développeur web : sites et panels | Web |
+| **EarthRebornMC** | Développeur PocketMine-MP | Bedrock |
 
-<a name="parcours"></a>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/section-journey-light.svg?v=5"/><img src="./assets/section-journey-dark.svg?v=5" width="100%" alt="γ′ Parcours — D’un premier plugin à l’indépendance."/></picture>
+## Parcours
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/journey-light.svg?v=5"/><img src="./assets/journey-dark.svg?v=5" width="100%" alt="2025 : Java et Minecraft chez EarthQuestMC · 2024 : web chez EarthQuestMC · 2023-2025 : PocketMine-MP chez EarthRebornMC"/></picture>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg"><img src="assets/journey-dark.svg" width="100%" alt="2023 PocketMine-MP EarthRebornMC, 2024 Web EarthQuestMC, 2025 Java et Minecraft EarthQuestMC, 2026 Freelance et open source Salks."></picture></p>
 
-<br/>
+## Avec quoi je travaille
 
-<!-- ─────────────────────────────────────────────────────────── δ′ compétences -->
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img src="assets/stack-dark.svg" width="100%" alt="Java, TypeScript, JavaScript, PHP, Dart · Flutter, Next.js, React, Node.js, Tauri, Forge, Bukkit · Spigot, PocketMine-MP, discord.js, MySQL, PostgreSQL, Supabase, Cloudflare, Docker, GitHub Actions"></picture></p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/section-stack-light.svg?v=5"/><img src="./assets/section-stack-dark.svg?v=5" width="100%" alt="δ′ Compétences — Ce avec quoi je travaille."/></picture>
+## Activité
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=5"/><img src="./assets/stack-dark.svg?v=5" width="100%" alt="Langages : Java, TypeScript, JavaScript, PHP, Rust, Dart · Minecraft : Forge, Bukkit/Spigot, PocketMine-MP, Resource Packs · Web et desktop : Next.js, React, Docusaurus, Tailwind, Tauri, Flutter · Données et outils : PostgreSQL, Redis, Supabase, Docker, Git, GitHub Actions"/></picture>
-
-<br/>
-
-<!-- ────────────────────────────────────────────────────────────── ε′ activité -->
-
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/section-activity-light.svg?v=5"/><img src="./assets/section-activity-dark.svg?v=5" width="100%" alt="ε′ Activité — Mon année en code."/></picture>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/generated/activity-light.svg?v=5"/><img src="./assets/generated/activity-dark.svg?v=5" width="100%" alt="Contributions des 12 derniers mois"/></picture>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/generated/languages-light.svg?v=5"/><img src="./assets/generated/languages-dark.svg?v=5" width="100%" alt="Langages les plus utilisés"/></picture>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/tiles-light.svg"><img src="assets/generated/tiles-dark.svg" width="100%" alt="Chiffres clés des 12 derniers mois"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/activity-light.svg"><img src="assets/generated/activity-dark.svg" width="100%" alt="Contributions des 12 derniers mois"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/languages-light.svg"><img src="assets/generated/languages-dark.svg" width="100%" alt="Langages les plus utilisés"></picture></p>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SalksCore/SalksCore/output/snake-light.svg"/>
-  <img src="https://raw.githubusercontent.com/SalksCore/SalksCore/output/snake-dark.svg" width="100%" alt="Un serpent qui mange mes contributions"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SalksCore/SalksCore/output/snake-light.svg">
+  <img src="https://raw.githubusercontent.com/SalksCore/SalksCore/output/snake-dark.svg" width="100%" alt="Un serpent qui mange mes contributions">
 </picture>
 
-<br/>
+<sub>Chiffres régénérés chaque nuit par une GitHub Action.</sub>
 
-<!-- ───────────────────────────────────────────────────────────── ϛ′ livre d'or -->
+## Livre d'or
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/section-guestbook-light.svg?v=5"/><img src="./assets/section-guestbook-dark.svg?v=5" width="100%" alt="ϛ′ Livre d’or — Passe dire bonjour."/></picture>
+Passe dire bonjour : ton message apparaît ici, en texte brut, 140 caractères au plus.
 
-<p>
-  <a href="https://github.com/SalksCore/SalksCore/issues/new?title=livre-d-or&body=Ton+message+ici+(140+caract%C3%A8res+max)"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-guestbook-light.svg?v=5"/><img src="./assets/btn-guestbook-dark.svg?v=5" height="46" alt="Signer le livre d’or"/></picture></a>
+<p align="center">
+<a href="https://github.com/SalksCore/SalksCore/issues/new?title=livre-d-or&body=Ton+message+ici+(140+caract%C3%A8res+max)"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-signer-le-livre-d-or-light.svg"><img src="assets/btn-signer-le-livre-d-or-dark.svg" height="46" alt="Signer le livre d’or"></picture></a>
 </p>
 
 <!-- GUESTBOOK:START -->
 
 <!-- GUESTBOOK:END -->
 
-<br/>
+## Contact
 
-<!-- ─────────────────────────────────────────────────────────────── ζ′ contact -->
+Un projet en tête ? Parlons-en.
 
-<a name="contact"></a>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/section-contact-light.svg?v=5"/><img src="./assets/section-contact-dark.svg?v=5" width="100%" alt="ζ′ Contact — Un projet en tête ? Parlons-en."/></picture>
-
-<p>
-  <a href="mailto:salks.pro@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg?v=5"/><img src="./assets/btn-email-dark.svg?v=5" height="46" alt="Écrire un email"/></picture></a>&nbsp;
-  <a href="https://salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg?v=5"/><img src="./assets/btn-portfolio-dark.svg?v=5" height="46" alt="Le portfolio · salks.me"/></picture></a>&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-discord-light.svg?v=5"/><img src="./assets/btn-discord-dark.svg?v=5" height="46" alt="Discord : salks"/></picture>
+<p align="center">
+<a href="mailto:salks.pro@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-ecrire-un-e-mail-light.svg"><img src="assets/btn-ecrire-un-e-mail-dark.svg" height="46" alt="Écrire un e-mail"></picture></a>&nbsp;
+<a href="https://salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-salks-me-light.svg"><img src="assets/btn-salks-me-dark.svg" height="46" alt="salks.me"></picture></a>&nbsp;
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-discord-salks-light.svg"><img src="assets/btn-discord-salks-dark.svg" height="46" alt="Discord · salks"></picture>
 </p>
 
-<br/>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg?v=5"/><img src="./assets/footer-dark.svg?v=5" width="100%" alt="Salks. — Ensemble, construisons quelque chose de grand."/></picture>
+<p><a href="https://salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-dark.svg" width="100%" alt="Conçu, développé et maintenu par Salks. Hermès  ·  Mnémosyne  ·  Calliope  ·  MySchool"></picture></a></p>

@@ -47,10 +47,10 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # couleurs de la DA : la rampe du calendrier, de l'encre vers le violet désaturé
+          # couleurs de la DA Salks. : la rampe du calendrier, de la surface vers le jaune
           outputs: |
-            dist/snake-dark.svg?color_snake=#ece8df&color_dots=#1b1b18,#34314a,#544d80,#8278bd,#b3a7e8
-            dist/snake-light.svg?color_snake=#1b1a17&color_dots=#e2ddd1,#cfc8e4,#a59bd6,#7a6cc2,#5a4bb0
+            dist/snake-dark.svg?color_snake=#efebe2&color_dots=#1b1812,#56482d,#7c6431,#af8831,#e4ae28
+            dist/snake-light.svg?color_snake=#1c1810&color_dots=#ece7de,#caba9c,#b69c69,#9d771b,#845200
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
