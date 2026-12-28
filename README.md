@@ -1,35 +1,41 @@
 <!-- Écrit par scripts/readme.mjs (dépôt SalksCore/SalksCore) : modifier scripts/readmes/profil.md puis relancer. -->
 
-![Salks · Salut, moi c’est Salks.](docs/salks.svg)
+![Salut, moi c’est Salks](docs/salks.svg)
 
-Je développe des outils pour le web, Discord et Minecraft. Je dessine aussi mes interfaces sur Figma. En ce moment, je travaille sur une famille d’outils pour réviser, organiser ses cours et gérer ses projets.
+# Je développe pour le web, Discord et Minecraft.
 
-**[Voir mon portfolio](https://salks.me/fr)** · [Mes réalisations](https://salks.me/fr/projets) · [Me contacter](mailto:salks.pro@gmail.com) · Discord **salks**
+J’ai commencé avec des serveurs Minecraft. Aujourd’hui, je passe aussi du temps sur Figma à dessiner les écrans que je développe avec Next.js. Une bonne partie de mes projets vient de besoins très concrets au lycée, comme ranger mes cours et préparer le bac de français.
 
-## Projets
+**[Mon portfolio](https://salks.me/fr)** · [Mes projets](https://salks.me/fr/projets) · [Mes prestations](https://salks.me/fr/services) · [E-mail](mailto:salks.pro@gmail.com) · Discord **salkscore**
 
-| Projet | À quoi ça sert | Sources |
-| --- | --- | --- |
-| [Hermès](https://hermes.salks.me) | Un salon par client, un devis et un suivi de projet directement sur ton serveur Discord. | [Code](https://github.com/SalksCore/hermes-bot) |
-| [Mnémosyne](https://mnemo.salks.me) | Retrouve tes cours, tes changements de salle et le contenu de ton sac dans tes messages privés Discord. | [Code](https://github.com/SalksCore/Mn-mosyne) |
-| [Calliope](https://calliope.salks.me) | Organise tes citations, construis ton analyse et emporte tes fiches de français en PDF ou en Word. | [Code](https://github.com/SalksCore/calliope) |
-| [MySchool](https://myschool.salks.me) | Numérise tes feuilles avec un scanner Wi-Fi, puis laisse MySchool retrouver leur matière, leur chapitre et leur ordre. | [Code](https://github.com/SalksCore/MySchool) |
-| [Kernpath](https://kern.salks.me) | Organiser son travail de développement dans une application de bureau. | [Code](https://github.com/SalksCore/kernpath) |
-| [Soutenir](https://don.salks.me) | Soutenir les projets de Salks. | [Site](https://github.com/SalksCore/don-site) |
-| [Olympe](https://olympe.salks.me) | Publier mon portfolio et suivre mes sites. | [Monorepo](https://github.com/SalksCore/salks-portfolio) |
+## Deux projets à essayer
+
+| [Calliope · Fiches du bac de français](https://calliope.salks.me/fiches/) | [Hermès · Commandes sur Discord](https://hermes.salks.me/fr) |
+| --- | --- |
+| [![Atelier de création Calliope](docs/atelier.png)](https://calliope.salks.me/fiches/) | [![Vitrine du bot Hermès](docs/hermes.png)](https://hermes.salks.me/fr) |
+| Choisis ton format, écris ton analyse et télécharge la fiche en PDF ou Word. Gratuit, sans compte. | Ouvre un salon privé par client, propose un devis et suis la commande jusqu’à sa livraison. |
+| [Code de Calliope](https://github.com/SalksCore/calliope) | [Code du bot](https://github.com/SalksCore/hermes-bot) |
+
+## Du côté des études
+
+- [Mnémosyne](https://mnemo.salks.me) réunit les infos PRONOTE et les trajets dans les messages privés Discord. [Voir le bot](https://github.com/SalksCore/Mn-mosyne)
+- [MySchool](https://myschool.salks.me) numérise les feuilles de cours et les classe par matière et par séance. [Voir l’application Flutter](https://github.com/SalksCore/MySchool)
+
+## Mes outils de développement
+
+- [Kernpath](https://github.com/SalksCore/kernpath) rapproche le travail sur les dépôts Git et la gestion des tâches.
+- [Olympe](https://github.com/SalksCore/salks-portfolio) me sert à publier mes articles et à surveiller mes sites.
+- [Chronos](https://github.com/SalksCore/chronos) rassemble la documentation de mes projets.
 
 ## Minecraft
 
-| Serveur | Rôle | Plateforme |
-|---|---|---|
-| **EarthQuestMC** | Développeur Java : mods Forge, plugins, réseau mod ↔ plugin | Java 1.7.10 |
-| **EarthQuestMC** | Développeur web : sites et panels | Web |
-| **EarthRebornMC** | Développeur PocketMine-MP | Bedrock |
+Sur **EarthQuestMC**, j’ai travaillé sur des mods Forge, des plugins Java et les échanges entre le serveur et le client. J’ai également développé des interfaces web pour l’équipe. Sur **EarthRebornMC**, je développais pour Bedrock avec PocketMine-MP.
 
+## Un projet ensemble ?
 
-## Atelier
+Décris-moi le fonctionnement que tu imagines et les personnes qui vont s’en servir. Pour un serveur, précise aussi la version du jeu et les plugins en place.
 
-Je passe de Figma à Next.js et TypeScript pour les sites. Côté Minecraft, je développe des plugins Java et PocketMine-MP ainsi que des mods Forge.
+**Discord** · salkscore &nbsp; **E-mail** · [salks.pro@gmail.com](mailto:salks.pro@gmail.com) &nbsp; [Soutenir mes projets](https://don.salks.me)
 
 ## Activité
 
@@ -50,7 +56,3 @@ Je passe de Figma à Next.js et TypeScript pour les sites. Côté Minecraft, je 
 <!-- GUESTBOOK:START -->
 
 <!-- GUESTBOOK:END -->
-
-## Contact
-
-[Parlons de ton projet](mailto:salks.pro@gmail.com) · [salks.me](https://salks.me/fr)

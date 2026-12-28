@@ -1,74 +1,49 @@
-![Salks · Calliope](docs/salks.svg)
+![Calliope](docs/salks.svg)
 
-# Calliope
+# Logiciel gratuit pour créer ses fiches du bac de français
 
-Organise tes citations, construis ton analyse et emporte tes fiches de français en PDF ou en Word.
+Prépare ton oral ou ta dissertation dans le navigateur, sans créer de compte. Le studio affiche le PDF pendant la rédaction. Tu peux conserver une version Word modifiable ou imprimer le document.
 
-[Site du projet](https://calliope.salks.me) · [Installation](#lancer-en-local) · [Signaler un problème](https://github.com/SalksCore/calliope/issues)
+**Next.js · PDF.js · jsPDF · DOCX**
 
-## Ce qu'elle fait
+[Site du projet](https://calliope.salks.me) · [Guide technique](docs/guide.md) · [Signaler un problème](https://github.com/SalksCore/calliope/issues)
 
-| Mode | Pour | Ce que contient la fiche |
-|---|---|---|
-| **Explication linéaire** | L'oral | Intro et conclusion, problématique, mouvements avec leurs lignes, citations avec procédés et analyse, question de grammaire |
-| **Dissertation** | L'écrit | Œuvre, auteur, mouvement, parcours, contexte, résumé, thèmes, citations clés, sujets et plans |
-| **Tableau d'explicitation** | Les deux | Une ligne par citation : **Nommer** le procédé, **Citer**, **Justifier** (ligne), **Expliciter** |
+![Accueil de Calliope](docs/accueil.png)
 
-Toute fiche, ancienne ou nouvelle, peut aussi s'exporter **en tableau**.
+## Choisir une fiche
 
-<div data-svg="shots:calliope"></div>
+| Besoin | Format | Exemple guidé |
+| --- | --- | --- |
+| Préparer un texte à l’oral | Explication linéaire | [Repérer les mouvements](https://calliope.salks.me/guides/explication-lineaire/) |
+| Réviser une œuvre intégrale | Dissertation | [Construire ses arguments](https://calliope.salks.me/guides/dissertation/) |
+| Justifier une interprétation | Tableau d’explicitation | [Relier citation et procédé](https://calliope.salks.me/guides/citations/) |
 
-## Le design du PDF
+[Créer ma fiche](https://calliope.salks.me/fiches/)
 
-| Réglage | Choix |
-|---|---|
-| **Modèle** | Calliope, Classique, Encre |
-| **Couleur** | Une palette, ou n'importe quelle couleur |
-| **Police** | Sans empattement ou à empattement |
-| **Taille et espacement** | Petite, moyenne ou grande ; compact ou aéré |
-| **Citations et bandeau** | Surlignées ou encadrées, bandeau de titre ou non |
+![Choix des trois formats dans le studio Calliope](docs/atelier.png)
 
-L'aperçu affiche **le vrai PDF**, rendu avec pdf.js à chaque modification.
+## Installation
 
-## Utiliser Calliope
+Node.js 20.9 ou plus récent et npm suffisent. Le script de préparation copie le moteur de prévisualisation PDF.
 
-Rien à installer : [calliope.salks.me](https://calliope.salks.me). Tes fiches restent dans ton navigateur. Pour les garder ou changer d'appareil, exporte-les en `.json` et réimporte-les.
-
-## Lancer en local
-
-Il faut **Node.js 20.9** ou plus récent.
-
-```bash
-git clone https://github.com/SalksCore/calliope.git
-cd calliope
-npm install
-npm run dev          # http://localhost:3000
+```sh
+npm ci
+npm run dev
 ```
 
-## Mettre en ligne
+## Premier essai
 
-```bash
-npm run build        # site 100 % statique dans out/
-```
+Choisis un exemple, remplace le titre et ajoute une citation. Vérifie le rendu dans Aperçu, puis exporte en PDF et en Word. Télécharge une sauvegarde JSON avant de changer de navigateur ou d’effacer les données du site.
 
-Pose le dossier `out/` sur n'importe quel hébergeur de fichiers. Le site officiel tourne sur Cloudflare. Le pied de page et les pages légales viennent du kit commun des sites Salks (`src/components/salks`) : remplace-les par les tiens si tu héberges ta copie.
+## Ressources
 
-## Comment c'est construit
+- [Ce qu'elle fait](docs/guide.md#ce-quelle-fait)
+- [Le design du PDF](docs/guide.md#le-design-du-pdf)
+- [Utiliser Calliope](docs/guide.md#utiliser-calliope)
+- [Lancer en local](docs/guide.md#lancer-en-local)
+- [Mettre en ligne](docs/guide.md#mettre-en-ligne)
+- [Comment c'est construit](docs/guide.md#comment-cest-construit)
+- [Contribuer](docs/guide.md#contribuer)
+- [Licence](docs/guide.md#licence)
 
-| Fichier | Rôle |
-|---|---|
-| `src/lib/fiche.ts` | Les trois modes et la conversion en tableau |
-| `src/lib/blocks.ts` | Met une fiche à plat : l'aperçu, le PDF et le Word lisent ces blocs |
-| `src/lib/design.ts`, `templates.ts` | Modèles, palette, police, taille |
-| `src/lib/pdf.ts`, `docx.ts` | Exports avec [jsPDF](https://github.com/parallax/jsPDF) et [docx](https://github.com/dolanmiu/docx), chargés au clic |
-| `src/components/editor/` | Le studio, les formulaires et l'aperçu fidèle |
-
-Next.js 16 (export statique), React 19, TypeScript. Aucun appel à un service tiers, aucune donnée envoyée.
-
-## Contribuer
-
-Tout est dans [CONTRIBUTING.md](CONTRIBUTING.md), y compris comment ajouter un mode de fichage. Les idées vont dans les [issues](https://github.com/SalksCore/calliope/issues).
-
-## Licence
-
-[GNU AGPL-3.0](LICENSE). Les versions publiées avant décembre 2026 restent sous MIT.
+[Licence](LICENSE) · [Salks](https://salks.me/fr) · Discord **salkscore**
