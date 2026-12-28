@@ -6,7 +6,7 @@
 
 J’ai commencé avec des serveurs Minecraft. Aujourd’hui, je passe aussi du temps sur Figma à dessiner les écrans que je développe avec Next.js. Une bonne partie de mes projets vient de besoins très concrets au lycée, comme ranger mes cours et préparer le bac de français.
 
-**[Mon portfolio](https://salks.me/fr)** · [Mes projets](https://salks.me/fr/projets) · [Mes prestations](https://salks.me/fr/services) · [E-mail](mailto:salks.pro@gmail.com) · Discord **salkscore**
+**[Mon portfolio](https://salks.me/fr)** · [Mes projets](https://salks.me/fr/projets) · [Parler de mon projet](https://salks.me/fr#contact) · [E-mail](mailto:salks.pro@gmail.com) · Discord **salkscore**
 
 ## Deux projets à essayer
 

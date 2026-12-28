@@ -14,9 +14,9 @@ Prépare ton oral ou ta dissertation dans le navigateur, sans créer de compte. 
 
 | Besoin | Format | Exemple guidé |
 | --- | --- | --- |
-| Préparer un texte à l’oral | Explication linéaire | [Repérer les mouvements](https://calliope.salks.me/guides/explication-lineaire/) |
-| Réviser une œuvre intégrale | Dissertation | [Construire ses arguments](https://calliope.salks.me/guides/dissertation/) |
-| Justifier une interprétation | Tableau d’explicitation | [Relier citation et procédé](https://calliope.salks.me/guides/citations/) |
+| Préparer un texte à l’oral | Explication linéaire | [Repérer les mouvements](docs/explication-lineaire.md) |
+| Réviser une œuvre intégrale | Dissertation | [Construire ses arguments](docs/dissertation.md) |
+| Justifier une interprétation | Tableau d’explicitation | [Relier citation et procédé](docs/citations.md) |
 
 [Créer ma fiche](https://calliope.salks.me/fiches/)
 
