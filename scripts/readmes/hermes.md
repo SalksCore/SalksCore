@@ -1,12 +1,12 @@
-<div data-svg="banner:hermes"></div>
-<div class="badges" data-svg="badges:238:AGPL-3.0:Node 20+:discord.js 14:Components V2:MySQL 8"></div>
-<div class="svgrow"><span data-svg="btn:238:Installer:p"></span><span data-svg="btn:238:Documentation:s"></span><span data-svg="btn:238:Signaler un bug:s"></span></div>
+![Salks · Hermès](docs/salks.svg)
 
-<div data-svg="notice:238:Hermès est maintenant open source. Le bot public de hermes.salks.me est arrêté et le panel web a été retiré : installe ta propre instance, tout se règle dans un fichier."></div>
+# Hermès
+
+Un salon par client, un devis et un suivi de projet directement sur ton serveur Discord.
+
+[Site du projet](https://hermes.salks.me) · [Installation](#installation) · [Signaler un problème](https://github.com/SalksCore/hermes-bot/issues)
 
 ## Ce qu'il fait
-
-<div data-svg="features:hermes"></div>
 
 | Module | Commandes | En bref |
 | --- | --- | --- |
@@ -19,8 +19,6 @@
 | **Mini-jeux** | `/pileouface` · `/de` · `/8ball` · `/pfc` · `/morpion` | Pour animer le serveur. |
 
 ## Le parcours d'une commande
-
-<div data-svg="flow"></div>
 
 À la fermeture, la transcription part dans le salon de logs et le ticket est effacé de la base.
 
@@ -98,8 +96,6 @@ Tout ce que réglait le panel se trouve dans `hermes.config.json` :
 }
 ```
 
-<div data-svg="layers"></div>
-
 - Le fichier est **relu dès qu'il change**, sans redémarrage.
 - Une erreur de syntaxe est signalée dans les logs et l'ancienne configuration est gardée.
 - Chaque valeur est vérifiée : un ID mal formé, une couleur invalide ou un mauvais type est ignoré.
@@ -152,5 +148,3 @@ Ouvre une [issue](https://github.com/SalksCore/hermes-bot/issues), puis une pull
 ## Licence
 
 [GNU AGPL-3.0](LICENSE) : si tu fais tourner une version modifiée pour d'autres, tu dois leur donner accès à ton code.
-
-<div data-svg="foot:238"></div>

@@ -1,47 +1,22 @@
 <!-- Écrit par scripts/readme.mjs (dépôt SalksCore/SalksCore) : modifier scripts/readmes/profil.md puis relancer. -->
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Salks. Ensemble, construisons quelque chose de grand. Développeur Minecraft et web, en freelance."></picture></p>
-<p align="center">
-<a href="#projets"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-mes-projets-light.svg"><img src="assets/btn-mes-projets-dark.svg" height="46" alt="Mes projets"></picture></a>&nbsp;
-<a href="https://salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-salks-me-light.svg"><img src="assets/btn-salks-me-dark.svg" height="46" alt="salks.me"></picture></a>&nbsp;
-<a href="#contact"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-me-contacter-light.svg"><img src="assets/btn-me-contacter-dark.svg" height="46" alt="Me contacter"></picture></a>
-</p>
+![Salks · Salut, moi c’est Salks.](docs/salks.svg)
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/facts-light.svg"><img src="assets/facts-dark.svg" width="100%" alt="4 projets open source, AGPL-3.0 licence commune, Java · TS Minecraft et web, France à distance"></picture></p>
+Je développe des outils pour le web, Discord et Minecraft. Je dessine aussi mes interfaces sur Figma. En ce moment, je travaille sur une famille d’outils pour réviser, organiser ses cours et gérer ses projets.
 
-## À propos
-
-Je développe pour Minecraft **Java** et **Bedrock** (plugins Bukkit / Spigot et PocketMine-MP, mods Forge, systèmes de jeu complets) et pour le **web** : sites, panels d'administration et API, du schéma de base de données jusqu'à la mise en ligne.
-
-Mes outils sont gratuits, développés au lycée, et publiés en open source sous **GNU AGPL-3.0**. Chacun a son site, sa couleur et sa documentation.
-
-| | |
-|---|---|
-| **Base** | France, à distance |
-| **Équipe** | [@EarthQuestMc](https://github.com/EarthQuestMc) |
-| **Discord** | salks |
-| **Contact** | salks.pro@gmail.com |
+**[Voir mon portfolio](https://salks.me/fr)** · [Mes réalisations](https://salks.me/fr/projets) · [Me contacter](mailto:salks.pro@gmail.com) · Discord **salks**
 
 ## Projets
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards-light.svg"><img src="assets/cards-dark.svg" width="100%" alt="Hermès : Commandes, espace client, avis, captcha, bienvenue, automodération. Mnémosyne : Le brief du matin, les alertes en direct, le sac du lendemain, l’heure de départ. Calliope : Explication linéaire, dissertation, tableau d’explicitation. PDF ou Word. MySchool : Scanne tes cours, retrouve-les partout, révise avec Claude. Kern : Ton poste de commande desktop. Don : Aider les projets à rester gratuits."></picture></p>
-
-| Projet | Ce que c'est | Stack | Code |
-|---|---|---|---|
-| **Hermès** | Bot Discord des freelances : commandes, espaces clients, avis | TypeScript, discord.js, MySQL | [hermes-bot](https://github.com/SalksCore/hermes-bot) |
-| **Mnémosyne** | PRONOTE dans tes messages Discord | TypeScript, GTFS, canvas | [Mn-mosyne](https://github.com/SalksCore/Mn-mosyne) |
-| **Calliope** | Fiches du bac de français, en PDF ou en Word | Next.js, jsPDF, pdf.js | [calliope](https://github.com/SalksCore/calliope) |
-| **MySchool** | Le classeur numérique, scanné et rangé tout seul | Flutter, Supabase, OCR | [MySchool](https://github.com/SalksCore/MySchool) |
-| **Kern** | Ton poste de commande desktop | Tauri, React | bientôt |
-
-<details>
-<summary><b>Et aussi</b></summary>
-
-- **Satisfactory** : mes forks de [FicsIt-Networks](https://github.com/SalksCore/FicsIt-Networks) et [FicsIt-Cam](https://github.com/SalksCore/FicsIt-Cam) (C++, Unreal).
-- **GameOfLife** : [un jeu multijoueur en temps réel](https://github.com/SalksCore/GameOfLife-API).
-- **MicroBit** : [le code de mes cartes micro:bit](https://github.com/SalksCore/MicroBit).
-
-</details>
+| Projet | À quoi ça sert | Sources |
+| --- | --- | --- |
+| [Hermès](https://hermes.salks.me) | Un salon par client, un devis et un suivi de projet directement sur ton serveur Discord. | [Code](https://github.com/SalksCore/hermes-bot) |
+| [Mnémosyne](https://mnemo.salks.me) | Retrouve tes cours, tes changements de salle et le contenu de ton sac dans tes messages privés Discord. | [Code](https://github.com/SalksCore/Mn-mosyne) |
+| [Calliope](https://calliope.salks.me) | Organise tes citations, construis ton analyse et emporte tes fiches de français en PDF ou en Word. | [Code](https://github.com/SalksCore/calliope) |
+| [MySchool](https://myschool.salks.me) | Numérise tes feuilles avec un scanner Wi-Fi, puis laisse MySchool retrouver leur matière, leur chapitre et leur ordre. | [Code](https://github.com/SalksCore/MySchool) |
+| [Kernpath](https://kern.salks.me) | Organiser son travail de développement dans une application de bureau. | [Code](https://github.com/SalksCore/kernpath) |
+| [Soutenir](https://don.salks.me) | Soutenir les projets de Salks. | [Site](https://github.com/SalksCore/don-site) |
+| [Olympe](https://olympe.salks.me) | Publier mon portfolio et suivre mes sites. | [Monorepo](https://github.com/SalksCore/salks-portfolio) |
 
 ## Minecraft
 
@@ -51,19 +26,14 @@ Mes outils sont gratuits, développés au lycée, et publiés en open source sou
 | **EarthQuestMC** | Développeur web : sites et panels | Web |
 | **EarthRebornMC** | Développeur PocketMine-MP | Bedrock |
 
-## Parcours
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg"><img src="assets/journey-dark.svg" width="100%" alt="2023 PocketMine-MP EarthRebornMC, 2024 Web EarthQuestMC, 2025 Java et Minecraft EarthQuestMC, 2026 Freelance et open source Salks."></picture></p>
+## Atelier
 
-## Avec quoi je travaille
-
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img src="assets/stack-dark.svg" width="100%" alt="Java, TypeScript, JavaScript, PHP, Dart · Flutter, Next.js, React, Node.js, Tauri, Forge, Bukkit · Spigot, PocketMine-MP, discord.js, MySQL, PostgreSQL, Supabase, Cloudflare, Docker, GitHub Actions"></picture></p>
+Je passe de Figma à Next.js et TypeScript pour les sites. Côté Minecraft, je développe des plugins Java et PocketMine-MP ainsi que des mods Forge.
 
 ## Activité
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/tiles-light.svg"><img src="assets/generated/tiles-dark.svg" width="100%" alt="Chiffres clés des 12 derniers mois"></picture></p>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/activity-light.svg"><img src="assets/generated/activity-dark.svg" width="100%" alt="Contributions des 12 derniers mois"></picture></p>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/languages-light.svg"><img src="assets/generated/languages-dark.svg" width="100%" alt="Langages les plus utilisés"></picture></p>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/activity-light.svg"><img src="assets/generated/activity-dark.svg" width="100%" alt="Activité sur GitHub"></picture>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SalksCore/SalksCore/output/snake-light.svg">
@@ -72,13 +42,10 @@ Mes outils sont gratuits, développés au lycée, et publiés en open source sou
 
 <sub>Chiffres régénérés chaque nuit par une GitHub Action.</sub>
 
-## Livre d'or
 
-Passe dire bonjour : ton message apparaît ici, en texte brut, 140 caractères au plus.
+## Livre d’or
 
-<p align="center">
-<a href="https://github.com/SalksCore/SalksCore/issues/new?title=livre-d-or&body=Ton+message+ici+(140+caract%C3%A8res+max)"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-signer-le-livre-d-or-light.svg"><img src="assets/btn-signer-le-livre-d-or-dark.svg" height="46" alt="Signer le livre d’or"></picture></a>
-</p>
+[Signer le livre d’or](https://github.com/SalksCore/SalksCore/issues/new?title=livre-d-or&body=Ton+message+ici)
 
 <!-- GUESTBOOK:START -->
 
@@ -86,12 +53,4 @@ Passe dire bonjour : ton message apparaît ici, en texte brut, 140 caractères a
 
 ## Contact
 
-Un projet en tête ? Parlons-en.
-
-<p align="center">
-<a href="mailto:salks.pro@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-ecrire-un-e-mail-light.svg"><img src="assets/btn-ecrire-un-e-mail-dark.svg" height="46" alt="Écrire un e-mail"></picture></a>&nbsp;
-<a href="https://salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-salks-me-light.svg"><img src="assets/btn-salks-me-dark.svg" height="46" alt="salks.me"></picture></a>&nbsp;
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-discord-salks-light.svg"><img src="assets/btn-discord-salks-dark.svg" height="46" alt="Discord · salks"></picture>
-</p>
-
-<p><a href="https://salks.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-dark.svg" width="100%" alt="Conçu, développé et maintenu par Salks. Hermès  ·  Mnémosyne  ·  Calliope  ·  MySchool"></picture></a></p>
+[Parlons de ton projet](mailto:salks.pro@gmail.com) · [salks.me](https://salks.me/fr)

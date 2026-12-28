@@ -1,10 +1,12 @@
-<div data-svg="banner:mnemosyne"></div>
-<div class="badges" data-svg="badges:350:AGPL-3.0:Node 20.11+:PRONOTE 2026:GTFS + GTFS-RT:Docker"></div>
-<div class="svgrow"><span data-svg="btn:350:Installer:p"></span><span data-svg="btn:350:Le site:s"></span><span data-svg="btn:350:Signaler un bug:s"></span></div>
+![Salks · Mnémosyne](docs/salks.svg)
+
+# Mnémosyne
+
+Retrouve tes cours, tes changements de salle et le contenu de ton sac dans tes messages privés Discord.
+
+[Site du projet](https://mnemo.salks.me) · [Installation](#installation) · [Signaler un problème](https://github.com/SalksCore/Mn-mosyne/issues)
 
 ## Ce qu'elle fait
-
-<div data-svg="features:mnemosyne"></div>
 
 | | |
 |---|---|
@@ -40,8 +42,6 @@ La console affiche un lien personnel :
 ```
 
 ### 2. Se laisser guider par le panneau
-
-<div data-svg="steps:350:Discord:Crée ton bot, colle son token, ajoute-le à ton compte:PRONOTE:Ton établissement, puis identifiants ou QR code:Profil:Prénom, fuseau, heures des briefs:Alertes:Ce qui te prévient, heures calmes:Trajets:Ton réseau, tes arrêts, ta marche"></div>
 
 ### 3. Activer les messages
 
@@ -133,5 +133,3 @@ web/              le panneau : HTML, CSS et JS, sans étape de build
 ## Contribuer et licence
 
 Les contributions sont bienvenues : voir [CONTRIBUTING.md](CONTRIBUTING.md). Mnémosyne est sous [GNU AGPL-3.0](LICENSE). Elle n'est affiliée ni à Index Éducation, éditeur de PRONOTE, ni à Discord.
-
-<div data-svg="foot:350"></div>

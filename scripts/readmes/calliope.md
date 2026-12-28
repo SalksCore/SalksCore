@@ -1,10 +1,12 @@
-<div data-svg="banner:calliope"></div>
-<div class="badges" data-svg="badges:128:AGPL-3.0:Next.js 16:100 % statique:PDF + Word:Sans compte"></div>
-<div class="svgrow"><span data-svg="btn:128:Ouvrir Calliope:p"></span><span data-svg="btn:128:Lancer en local:s"></span><span data-svg="btn:128:Proposer une idée:s"></span></div>
+![Salks · Calliope](docs/salks.svg)
+
+# Calliope
+
+Organise tes citations, construis ton analyse et emporte tes fiches de français en PDF ou en Word.
+
+[Site du projet](https://calliope.salks.me) · [Installation](#lancer-en-local) · [Signaler un problème](https://github.com/SalksCore/calliope/issues)
 
 ## Ce qu'elle fait
-
-<div data-svg="features:calliope"></div>
 
 | Mode | Pour | Ce que contient la fiche |
 |---|---|---|
@@ -70,5 +72,3 @@ Tout est dans [CONTRIBUTING.md](CONTRIBUTING.md), y compris comment ajouter un m
 ## Licence
 
 [GNU AGPL-3.0](LICENSE). Les versions publiées avant décembre 2026 restent sous MIT.
-
-<div data-svg="foot:128"></div>

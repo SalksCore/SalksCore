@@ -1,10 +1,12 @@
-<div data-svg="banner:myschool"></div>
-<div class="badges" data-svg="badges:192:AGPL-3.0:Flutter 3.24+:Windows · Android:Supabase:Hors ligne"></div>
-<div class="svgrow"><span data-svg="btn:192:Installer:p"></span><span data-svg="btn:192:Le site:s"></span><span data-svg="btn:192:Signaler un bug:s"></span></div>
+![Salks · MySchool](docs/salks.svg)
+
+# MySchool
+
+Numérise tes feuilles avec un scanner Wi-Fi, puis laisse MySchool retrouver leur matière, leur chapitre et leur ordre.
+
+[Site du projet](https://myschool.salks.me) · [Installation](#installation) · [Signaler un problème](https://github.com/SalksCore/MySchool/issues)
 
 ## Ce qu'il fait
-
-<div data-svg="features:myschool"></div>
 
 | | |
 |---|---|
@@ -18,8 +20,6 @@
 | **Dépôt libre** | Sujets de DS, corrigés, photos de tableau : n'importe quel fichier, jusqu'à 50 Mo. |
 
 ## L'identifiant
-
-<div data-svg="ident"></div>
 
 Tu l'écris en haut de chaque feuille, au stylo. Le numéro de page va dans la marge. Les confusions classiques de l'OCR (`5` / `S`, `0` / `O`, tirets) sont corrigées, et la lecture est alors marquée « incertaine » pour que tu vérifies.
 
@@ -122,5 +122,3 @@ Ouvre une [issue](https://github.com/SalksCore/MySchool/issues) pour décrire le
 ## Licence
 
 [GNU AGPL-3.0](LICENSE) : tu peux utiliser, modifier et partager MySchool. Si tu fais tourner une version modifiée pour d'autres, tu dois leur donner accès à ton code.
-
-<div data-svg="foot:192"></div>
