@@ -10,7 +10,7 @@ J’ai commencé avec des serveurs Minecraft. Aujourd’hui, je passe aussi du t
 
 | [Calliope · Fiches du bac de français](https://calliope.salks.me/fiches/) | [Hermès · Commandes sur Discord](https://hermes.salks.me/fr) |
 | --- | --- |
-| [![Atelier de création Calliope](docs/atelier.png)](https://calliope.salks.me/fiches/) | [![Vitrine du bot Hermès](docs/hermes.png)](https://hermes.salks.me/fr) |
+| [<picture><source media="(prefers-color-scheme: dark)" srcset="docs/atelier-dark.png"><img src="docs/atelier.png" alt="Atelier de création Calliope" width="100%"></picture>](https://calliope.salks.me/fiches/) | [<picture><source media="(prefers-color-scheme: dark)" srcset="docs/hermes-dark.png"><img src="docs/hermes.png" alt="Vitrine Hermès" width="100%"></picture>](https://hermes.salks.me/fr) |
 | Choisis ton format, écris ton analyse et télécharge la fiche en PDF ou Word. Gratuit, sans compte. | Ouvre un salon privé par client, propose un devis et suis la commande jusqu’à sa livraison. |
 | [Code de Calliope](https://github.com/SalksCore/calliope) | [Code du bot](https://github.com/SalksCore/hermes-bot) |
 

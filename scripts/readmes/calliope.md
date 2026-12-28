@@ -8,7 +8,7 @@ Prépare ton oral ou ta dissertation dans le navigateur, sans créer de compte. 
 
 [Site du projet](https://calliope.salks.me) · [Guide technique](docs/guide.md) · [Signaler un problème](https://github.com/SalksCore/calliope/issues)
 
-![Accueil de Calliope](docs/accueil.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/accueil-dark.png"><img src="docs/accueil.png" alt="Accueil de Calliope" width="100%"></picture>
 
 ## Choisir une fiche
 
@@ -20,7 +20,7 @@ Prépare ton oral ou ta dissertation dans le navigateur, sans créer de compte. 
 
 [Créer ma fiche](https://calliope.salks.me/fiches/)
 
-![Choix des trois formats dans le studio Calliope](docs/atelier.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/atelier-dark.png"><img src="docs/atelier.png" alt="Choix des trois formats dans le studio Calliope" width="100%"></picture>
 
 ## Installation
 
