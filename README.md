@@ -12,13 +12,14 @@ J’ai commencé à coder sur des serveurs Minecraft. Aujourd’hui, je dessine 
 | --- | --- |
 | [<picture><source media="(prefers-color-scheme: dark)" srcset="docs/atelier-dark.png"><img src="docs/atelier.png" alt="Atelier de création Calliope" width="100%"></picture>](https://calliope.salks.me/fiches/) | [<picture><source media="(prefers-color-scheme: dark)" srcset="docs/hermes-dark.png"><img src="docs/hermes.png" alt="Vitrine Hermès" width="100%"></picture>](https://hermes.salks.me/fr) |
 | Choisis ton format, écris ton analyse et télécharge la fiche en PDF ou Word. Gratuit, sans compte. | Ouvre un salon privé par client, propose un devis et suis la commande jusqu’à sa livraison. |
-| [Code de Calliope](https://github.com/SalksCore/calliope) | [Documentation d’Hermès](https://hermes.salks.me/fr/docs) |
+| [Code de Calliope](https://github.com/SalksLab/calliope) | [Documentation d’Hermès](https://hermes.salks.me/fr/docs) |
 
 ## À explorer dans le code
 
-- **[Mnémosyne](https://github.com/SalksCore/Mn-mosyne)** envoie les changements d’emploi du temps, les devoirs et les nouvelles notes PRONOTE en message privé sur Discord.
-- **[Parkour](https://github.com/SalksCore/parkour)** gère les checkpoints et le chrono sur un serveur Minecraft Paper. Le [mod Fabric](https://github.com/SalksCore/parkour-companion) complète le plugin côté joueur.
-- **Game of Life** relie une [API temps réel](https://github.com/SalksCore/GameOfLife-API), une [interface mobile](https://github.com/SalksCore/GameOfLife-PHONE) et un [outil de modération](https://github.com/SalksCore/GameOfLife-ADMIN).
+- **[Mnémosyne](https://github.com/SalksLab/Mn-mosyne)** envoie les changements d’emploi du temps, les devoirs et les nouvelles notes PRONOTE en message privé sur Discord.
+- **[Parkour](https://github.com/SalksLab/parkour)** gère les checkpoints et le chrono sur un serveur Minecraft Paper. Le [mod Fabric](https://github.com/SalksLab/parkour-companion) complète le plugin côté joueur.
+- **[Broad Coookie](https://github.com/SalksLab/broad-coookie)** permet aux opérateurs d’un serveur PocketMine-MP 5 de programmer des annonces depuis le chat.
+- **Game of Life** relie une [API temps réel](https://github.com/SalksLab/GameOfLife-API), une [interface mobile](https://github.com/SalksLab/GameOfLife-PHONE) et un [outil de modération](https://github.com/SalksLab/GameOfLife-ADMIN).
 
 ## Activité
 
