@@ -5,7 +5,7 @@
 //
 // Les textes sont dans scripts/readmes/<projet>.md. Chaque <div data-svg="…"></div> y devient
 // une image <picture> (version claire et sombre) ; le reste est du Markdown GitHub ordinaire.
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { ART, PROJECTS } from './art.mjs';
 import { HUES, ROOT, tokens, write } from './theme.mjs';
@@ -71,10 +71,5 @@ md = md.replace(/<div(?: class="[^"]*")? data-svg="([^"]+)"><\/div>/g, (_, spec)
 
 const header = `<!-- Écrit par scripts/readme.mjs (dépôt SalksCore/SalksCore) : modifier scripts/readmes/${key}.md puis relancer. -->\n\n`;
 const out = join(repo, 'README.md');
-// Le livre d'or du profil est rempli par une GitHub Action : on garde ses signatures.
-if (profile && existsSync(out)) {
-  const old = readFileSync(out, 'utf8').match(/<!-- GUESTBOOK:START -->[\s\S]*?<!-- GUESTBOOK:END -->/);
-  if (old) md = md.replace(/<!-- GUESTBOOK:START -->[\s\S]*?<!-- GUESTBOOK:END -->/, old[0]);
-}
 writeFileSync(out, header + md.trim() + '\n');
 console.log(`${key} → ${out}`);

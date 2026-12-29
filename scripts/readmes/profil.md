@@ -1,40 +1,49 @@
-![Salut, moi c’est Salks](docs/salks.svg)
+<a href="https://github.com/SalksLab">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/desk-dark.svg">
+    <img src="docs/desk-light.svg" width="100%" alt="Salks — Développement web, design et Minecraft. Découvrir SalksLab.">
+  </picture>
+</a>
 
-J’ai commencé à coder sur des serveurs Minecraft. Aujourd’hui, je dessine mes interfaces sur Figma et je développe des sites et des bots Discord. J’ai créé Calliope pour préparer mes fiches du bac de français et Mnémosyne pour savoir, avant de partir, si mon premier cours est maintenu.
+<p align="center">
+  <strong><a href="https://github.com/SalksLab">Découvrir SalksLab</a></strong>　·　<a href="https://salks.me/fr">Mon portfolio</a>　·　<a href="mailto:salks.pro@gmail.com">M’écrire</a>
+</p>
 
-[Portfolio](https://salks.me/fr) · [SalksLab](https://github.com/SalksLab) · [Me contacter](mailto:salks.pro@gmail.com) · Discord **salkscore**
+## Salut, moi c’est Salks.
 
-## Deux projets à essayer
+J’ai appris à coder en bricolant des serveurs Minecraft. Dans Parkour, si tu rates un saut, tu repars du dernier checkpoint. Et si tu veux battre ton record, tu peux courir contre ton propre fantôme.
 
-| [Calliope · Fiches du bac de français](https://calliope.salks.me/fiches/) | [Hermès · Commandes sur Discord](https://hermes.salks.me/fr) |
-| --- | --- |
-| [<picture><source media="(prefers-color-scheme: dark)" srcset="docs/atelier-dark.png"><img src="docs/atelier.png" alt="Atelier de création Calliope" width="100%"></picture>](https://calliope.salks.me/fiches/) | [<picture><source media="(prefers-color-scheme: dark)" srcset="docs/hermes-dark.png"><img src="docs/hermes.png" alt="Vitrine Hermès" width="100%"></picture>](https://hermes.salks.me/fr) |
-| Choisis ton format, écris ton analyse et télécharge la fiche en PDF ou Word. Gratuit, sans compte. | Ouvre un salon privé par client, propose un devis et suis la commande jusqu’à sa livraison. |
-| [Code de Calliope](https://github.com/SalksLab/calliope) | [Documentation d’Hermès](https://hermes.salks.me/fr/docs) |
+Depuis, je me suis mis à Figma pour dessiner les interfaces que je développe avec Next.js. Plusieurs de mes projets viennent du lycée. Le plus utile le matin, c’est celui qui me dit si mon premier cours est annulé. En période de bac, c’est celui qui m’évite de refaire quinze fois la même mise en page.
 
-## À explorer dans le code
+## [SalksLab](https://github.com/SalksLab) ↗
 
-- **[Mnémosyne](https://github.com/SalksLab/Mn-mosyne)** envoie les changements d’emploi du temps, les devoirs et les nouvelles notes PRONOTE en message privé sur Discord.
-- **[Parkour](https://github.com/SalksLab/parkour)** gère les checkpoints et le chrono sur un serveur Minecraft Paper. Le [mod Fabric](https://github.com/SalksLab/parkour-companion) complète le plugin côté joueur.
-- **[Broad Coookie](https://github.com/SalksLab/broad-coookie)** permet aux opérateurs d’un serveur PocketMine-MP 5 de programmer des annonces depuis le chat.
-- **Game of Life** relie une [API temps réel](https://github.com/SalksLab/GameOfLife-API), une [interface mobile](https://github.com/SalksLab/GameOfLife-PHONE) et un [outil de modération](https://github.com/SalksLab/GameOfLife-ADMIN).
+C’est là que je rassemble mes projets. Si tu veux en essayer un, commence par **[ouvrir Calliope](https://calliope.salks.me/fiches/)**. Tu peux créer une fiche pour l’oral de français et repartir avec ton PDF ou ton document Word, gratuitement et sans compte.
 
-## Activité
+**[Le code de Calliope](https://github.com/SalksLab/calliope)** · **[Tous les dépôts publics](https://github.com/orgs/SalksLab/repositories)**
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/activity-light.svg"><img src="assets/generated/activity-dark.svg" width="100%" alt="Activité sur GitHub"></picture>
+### Dans mes messages Discord
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SalksCore/SalksCore/output/snake-light.svg">
-  <img src="https://raw.githubusercontent.com/SalksCore/SalksCore/output/snake-dark.svg" width="100%" alt="Un serpent qui mange mes contributions">
-</picture>
+**[Mnémosyne](https://github.com/SalksLab/Mn-mosyne)** m’envoie mon emploi du temps PRONOTE le matin, puis les changements de salle, les devoirs et les nouvelles notes au fil de la journée. [Voir le fonctionnement](https://mnemo.salks.me)
 
-<sub>Chiffres régénérés chaque nuit par une GitHub Action.</sub>
+**[Hermès](https://hermes.salks.me/fr)** garde le devis, les retours du client et les fichiers d’une commande dans un seul salon privé. [Lire le guide](https://hermes.salks.me/fr/docs)
 
+### Dans le navigateur
 
-## Livre d’or
+Sur **Game of Life**, les joueurs participent depuis leur téléphone. Les trois parties du projet sont accessibles séparément — [interface mobile](https://github.com/SalksLab/GameOfLife-PHONE), [API temps réel](https://github.com/SalksLab/GameOfLife-API) et [modération](https://github.com/SalksLab/GameOfLife-ADMIN).
 
-[Signer le livre d’or](https://github.com/SalksCore/SalksCore/issues/new?title=livre-d-or&body=Ton+message+ici)
+### De retour sur Minecraft
 
-<!-- GUESTBOOK:START -->
+<a href="https://github.com/SalksLab/parkour">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/parkour-dark.svg">
+    <img src="docs/parkour-light.svg" width="100%" alt="Un cube saute de plateforme en plateforme jusqu’au drapeau. Ouvrir Parkour.">
+  </picture>
+</a>
 
-<!-- GUESTBOOK:END -->
+Avec **[Parkour](https://github.com/SalksLab/parkour)**, le serveur Paper gère le chrono et les checkpoints. Le **[mod Fabric](https://github.com/SalksLab/parkour-companion)** affiche le fantôme et les temps intermédiaires côté joueur. Côté Bedrock, **[Broad Coookie](https://github.com/SalksLab/broad-coookie)** sert à programmer les annonces d’un serveur PocketMine-MP 5 directement depuis le chat.
+
+---
+
+**Tu veux me montrer une maquette, un serveur ou une idée de bot ?**
+
+Sur Discord, c’est `salkscore`. Tu peux aussi [me contacter par mail](mailto:salks.pro@gmail.com).
